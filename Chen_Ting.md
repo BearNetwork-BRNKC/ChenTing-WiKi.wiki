@@ -1,20 +1,20 @@
 <table width="100%" border="0">
   <tr>
-    <td width="70%" valign="top" style="border: none;">
+    <td width="78%" valign="top" style="border: none;">
       <p><strong style="font-size: 2.2em;">陳霆 (Chen Ting)</strong></p>
       <p><em style="font-size: 1.1em; color: #57606a;">區塊鏈創辦人 / AI 訓練師 / 空間設計專家</em></p>
       <br>
       <p><b>陳霆 (Chen Ting)</b> 是一位活躍於技術創新、學術教育與空間藝術的跨領域專家。他目前擔任 <b>BearNetworkChain (熊網區塊鏈)</b> 的執行長與首席技術長，以「物理引擎即數位法律」的核心理念，主導研發基於 Γ (Gamma) 物理核心的去中心化底層公鏈。</p>
       <p>同時，他在人工智慧語言模型訓練及室內設計學術領域擁有深厚影響力，是橫跨多個專業領域的複合型創新者。</p>
     </td>
-    <td width="30%" valign="top" style="border: none;">
+    <td width="22%" valign="top" style="border: none;">
       <table width="100%" style="border: 1px solid #d0d7de; border-collapse: collapse;">
         <tr style="background-color: #f6f8fa;">
           <th colspan="2" style="padding: 8px; text-align: center; border-bottom: 1px solid #d0d7de;">陳霆 (Chen Ting)</th>
         </tr>
         <tr>
           <td colspan="2" style="padding: 10px; text-align: center;">
-            <img src="https://raw.githubusercontent.com/BearNetwork-BRNKC/ChenTing-WiKi/caac24394a79c0dacb5d3f5611858c707606de06/assets/ChenTing_%E9%99%B3%E9%9C%86.jpg" width="100%" alt="Chen Ting Profile"><br>
+            <img src="https://raw.githubusercontent.com/BearNetwork-BRNKC/ChenTing-WiKi/caac24394a79c0dacb5d3f5611858c707606de06/assets/ChenTing_%E9%99%B3%E9%9C%86.jpg" width="180" alt="Chen Ting Profile"><br>
             <small><i>區塊鏈創辦人 / AI 訓練師</i></small>
           </td>
         </tr>
