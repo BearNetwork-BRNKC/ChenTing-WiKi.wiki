@@ -1,9 +1,11 @@
-| **陳霆 (Chen Ting)** |
-| :---: |
-| <img src="https://github.com/BearNetwork-BRNKC/ChenTing-WiKi/blob/caac24394a79c0dacb5d3f5611858c707606de06/assets/ChenTing_%E9%99%B3%E9%9C%86.jpg" width="250" alt="Chen Ting Profile"> |
-| *區塊鏈創辦人 / AI 訓練師 / 空間設計專家* |
-| **個人資料** | |
-| --- | --- |
+<img align="right" src="https://github.com/BearNetwork-BRNKC/ChenTing-WiKi/blob/caac24394a79c0dacb5d3f5611858c707606de06/assets/ChenTing_%E9%99%B3%E9%9C%86.jpg" width="250" alt="Chen Ting Profile">
+
+# 陳霆 (Chen Ting)
+*區塊鏈創辦人 / AI 訓練師 / 空間設計專家*
+
+### 個人資料
+| 項目 | 資訊 |
+| :--- | :--- |
 | **國籍** | 🇹🇼 中華民國（臺灣） |
 | **現職** | 熊網區塊鏈 執行長兼 CTO<br>築御空間美學設計 負責人 |
 | **學術教職** | 中國閩南師範大學 講師<br>東海大學 室設 3D 講師 |
