@@ -1,4 +1,4 @@
-# 🐻 ChenTing-WiKi — 陳霆的個人知識庫
+# 🐻 ChenTing-陳霆 WiKi
 
 > 「物理引擎不僅僅是模擬，它是數位世界的法律。」— Chen Ting
 
@@ -52,6 +52,3 @@
 | 2026-05-14 | 模板 | Templates/Template_Person | 建立人物頁面標準模板 |
 
 ---
-
-> [!NOTE]
-> 本 Wiki 由 **陳霆 (Chen Ting)** 親自維護，所有內容均代表其個人立場與研究成果。
