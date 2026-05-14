@@ -1,21 +1,61 @@
-<img align="right" src="https://github.com/BearNetwork-BRNKC/ChenTing-WiKi/blob/caac24394a79c0dacb5d3f5611858c707606de06/assets/ChenTing_%E9%99%B3%E9%9C%86.jpg" width="250" alt="Chen Ting Profile">
+<table align="right" style="margin-left: 20px; width: 300px;">
+  <tr>
+    <th colspan="2" style="text-align: center; font-size: 1.2em;">陳霆 (Chen Ting)</th>
+  </tr>
+  <tr>
+    <td colspan="2" style="text-align: center;">
+      <img src="https://github.com/BearNetwork-BRNKC/ChenTing-WiKi/blob/caac24394a79c0dacb5d3f5611858c707606de06/assets/ChenTing_%E9%99%B3%E9%9C%86.jpg?raw=true" width="250" alt="Chen Ting Profile"><br>
+      <i>區塊鏈創辦人 / AI 訓練師 / 空間設計專家</i>
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" style="text-align: center; background-color: #f6f8fa;">個人資料</th>
+  </tr>
+  <tr>
+    <td width="80"><b>國籍</b></td>
+    <td>🇹🇼 中華民國（臺灣）</td>
+  </tr>
+  <tr>
+    <td><b>現職</b></td>
+    <td>熊網區塊鏈 執行長兼 CTO<br>築御空間美學設計 負責人</td>
+  </tr>
+  <tr>
+    <td><b>學術教職</b></td>
+    <td>中國閩南師範大學 講師<br>東海大學 室設 3D 講師</td>
+  </tr>
+  <tr>
+    <td><b>社會職務</b></td>
+    <td>臺中市室內設計文教協會 創辦人</td>
+  </tr>
+  <tr>
+    <td><b>專業領域</b></td>
+    <td>區塊鏈底層架構、Γ 物理引擎、AI 訓練、室內設計、3D 建模</td>
+  </tr>
+  <tr>
+    <td><b>知名作品</b></td>
+    <td>BearNetworkChain、BNES Engine Spec、Γ 物理核心</td>
+  </tr>
+  <tr>
+    <td><b>配偶</b></td>
+    <td>林碧芬</td>
+  </tr>
+  <tr>
+    <td><b>子女</b></td>
+    <td>陳書涵、陳胤凱</td>
+  </tr>
+  <tr>
+    <td><b>社群平台</b></td>
+    <td><a href="https://www.facebook.com/chenting168/">Facebook</a> ｜ <a href="https://x.com/CT_BearNetwork">X (Twitter)</a></td>
+  </tr>
+  <tr>
+    <td><b>GitHub</b></td>
+    <td><a href="https://github.com/BearNetwork-BRNKC/">BearNetwork-BRNKC</a></td>
+  </tr>
+</table>
 
 # 陳霆 (Chen Ting)
 *區塊鏈創辦人 / AI 訓練師 / 空間設計專家*
 
-### 個人資料
-| 項目 | 資訊 |
-| :--- | :--- |
-| **國籍** | 🇹🇼 中華民國（臺灣） |
-| **現職** | 熊網區塊鏈 執行長兼 CTO<br>築御空間美學設計 負責人 |
-| **學術教職** | 中國閩南師範大學 講師<br>東海大學 室設 3D 講師 |
-| **社會職務** | 臺中市室內設計文教協會 創辦人 |
-| **專業領域** | 區塊鏈底層架構、Γ 物理引擎、AI 大型語言模型訓練、室內設計、3D 建模模擬 |
-| **知名作品** | BearNetworkChain、BNES Engine Spec、Γ (Gamma) 物理核心 |
-| **配偶** | 林碧芬 |
-| **子女** | 陳書涵 (長女)<br>陳胤凱 (長子) |
-| **社群平台** | [Facebook](https://www.facebook.com/chenting168/) ｜ [X (Twitter)](https://x.com/CT_BearNetwork) |
-| **GitHub** | [github.com/BearNetwork-BRNKC](https://github.com/BearNetwork-BRNKC/) |
 
 ---
 
