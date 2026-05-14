@@ -1,14 +1,16 @@
-## 導航
+## 🏠 導航
 - [[首頁|Home]]
 - [[關於我|Chen_Ting]]
 
-## 專案分類
-- [熊網鏈 (BearNetworkChain)](https://github.com/BearNetworkChain)
-- [BNES 物理引擎](https://github.com/BearNetworkChain/BNES)
+---
 
-## 維基工具
-- [[內容模版|Templates/Home]]
+## ⛓️ 區塊鏈專案
+- [BearNetworkChain 組織](https://github.com/BearNetwork-BRNKC)
+- [BNES 物理引擎規格](https://github.com/BearNetwork-BRNKC/BearNetworkChain-Physics-Engine-Canonical-Definition)
 
 ---
-> [!TIP]
-> 歡迎來到我的個人 Wiki。
+
+## 🛠️ Wiki 工具
+- [[人物模板|Templates/Template_Person]]
+
+---
