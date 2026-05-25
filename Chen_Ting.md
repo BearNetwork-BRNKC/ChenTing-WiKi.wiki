@@ -94,7 +94,7 @@
 ## 著作與研究
 
 - BearNetworkchain Execution Specification Canonical DOI: [doi:10.5281/zenodo.20369740](https://doi.org/10.5281/zenodo.20369740),[doi:10.5281/zenodo.20370698](https://doi.org/10.5281/zenodo.20370699)
-- Execution-Bound Artifact Reconstruction Layer <a href="https://doi.org/10.5281/zenodo.20372986"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.20372986.svg" alt="DOI"></a>
+- Execution-Bound Artifact Reconstruction Layer Canonical DOI: [doi:10.5281/zenodo.20372985](https://doi.org/10.5281/zenodo.20372985)
 
 ---
 
